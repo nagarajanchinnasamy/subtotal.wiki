@@ -31,3 +31,16 @@ When using `pivotUI()` API, `rendererName` can take one of the following values:
     "Table With Subtotal Heatmap"
     "Table With Subtotal Row Heatmap"
     "Table With Subtotal Col Heatmap"
+
+### aggregator
+
+When using `pivot()` API, to make use of the aggregators provided by this plugin, value of `aggregator` parameter must be set to `$.pivotUtilities.subtotal_aggregators[<*name of a subtotal aggregator*>]`. Aggregator name can be one of the following:
+
+    "Count As Fraction Of Parent Row"
+    "Count As Fraction Of Parent Column"
+    "Sum As Fraction Of Parent Row"
+    "Sum As Fraction Of Parent Column"
+
+### aggregators
+
+`$.pivotUtilities.subtotal_aggregators` is a dictionary of aggregators specific to this plugin. Value of `aggregators` parameter must be set to `$.pivotUtilities.subtotal_aggregators`.
