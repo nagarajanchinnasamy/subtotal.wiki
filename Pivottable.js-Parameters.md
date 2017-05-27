@@ -1,3 +1,9 @@
+
+[dataClass](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Pivottable.js-Parameters#dataclass)  
+[renderer](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Pivottable.js-Parameters#renderer)  
+[renderers](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Pivottable.js-Parameters#renderers)  
+[rendererName](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Pivottable.js-Parameters#renderername)  
+
 ### dataClass
 
 When using `pivot()` or `pivotUI()` API, value of `dataClass` parameter must be set to `$.pivotUtilities.SubtotalPivotData`.
