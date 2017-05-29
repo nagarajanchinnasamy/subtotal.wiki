@@ -24,13 +24,13 @@ Subtotal.js implements the [Universal Module Definition (UMD)](https://github.co
 If you are loading the scripts directly (as in the [examples](http://nagarajanchinnasamy.com/subtotal)), you need to:
 
 1. load the dependencies:
-  1. jQuery in all cases
-  2. jQueryUI for the interactive `pivotUI()` function (see below)
-  3. D3.js, C3.js and/or Google Charts if you use [charting plugins](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)
+    1. jQuery in all cases
+    2. jQueryUI for the interactive `pivotUI()` function (see below)
+    3. D3.js, C3.js and/or Google Charts if you use [charting plugins](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)
 2. load the PivotTable.js files:
-  1. `pivot.min.js`
+    1. `pivot.min.js`
 3. load the Subtotal.js files:
-  1. `subtotal.min.js`
+    1. `subtotal.min.js`
 
 Here is the source code of an [exmaple](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/blob/master/examples/105_default.html/) 
 
