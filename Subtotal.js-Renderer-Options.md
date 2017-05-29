@@ -1,19 +1,27 @@
-* [rowSubtotalDisplay](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#rowsubtotaldisplay)
-* [colSubtotalDisplay](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#colsubtotaldisplay)
-* [collapseRowsAt](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#collapserowsat)
-* [collapseColsAt](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#collapsecolsat)
 * [arrowCollapsed](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#arrowcollapsed)
 * [arrowExpanded](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#arrowexpanded)
+* [collapseColsAt](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#collapsecolsat)
+* [collapseRowsAt](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#collapserowsat)
+* [colSubtotalDisplay](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#colsubtotaldisplay)
+* [rowSubtotalDisplay](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#rowsubtotaldisplay)
 * [table.eventHandlers](https://github.com/nagarajanchinnasamy/pivottable-subtotal-renderer/wiki/Subtotal.js-Renderer-Options#tableeventhandlers)
 
+### arrowCollapsed
 
-### rowSubtotalDisplay
+This option can be used to customize the default collapsed arrow ("\u25B6") displayed with subtotal row/column labels and pivot axis labels.
 
-Is a dictionary of options that can be used to control the way row-subtotals are displayed. It supports following options:
+### arrowExpanded
 
-    "disableExpandCollapse" - Disables expand collapse operations.
-    "disableSubtotal" - Disables displaying of subtotals. This also disables expand collapse operations.
-    "hideOnExpand" - Enables hiding of subtotals when expanded.
+This option can be used to customize the default expanded arrow ("\u25B6") displayed with subtotal row/column labels and pivot axis labels.
+
+### collapseColsAt
+
+This option can be set to a `numeric` value as index of one of the elements of `cols` array. If this option is set, columns are collapsed at the given column attribute whenever the pivot table is (re)rendered. The default behavior is to render all columns expanded initially (ie., no collapse).
+
+### collapseRowsAt
+
+This option can be set to a `numeric` value as index of one of the elements of `rows` array. If this option is set, rows are collapsed at the given row attribute whenever the pivot table is (re)rendered.  The default behavior is to render all rows expanded initially (ie., no collapse).
+
 
 ### colSubtotalDisplay
 
@@ -23,21 +31,13 @@ Is a dictionary of options that can be used to control the way column-subtotals 
     "disableSubtotal" - Disables displaying of subtotals. This also disables expand collapse operations.
     "hideOnExpand" - Enables hiding of subtotals when expanded.
 
-### collapseRowsAt
+### rowSubtotalDisplay
 
-This option can be set to a `numeric` value as index of one of the elements of `rows` array. If this option is set, rows are collapsed at the given row attribute whenever the pivot table is (re)rendered.  The default behavior is to render all rows expanded initially (ie., no collapse).
+Is a dictionary of options that can be used to control the way row-subtotals are displayed. It supports following options:
 
-### collapseColsAt
-
-This option can be set to a `numeric` value as index of one of the elements of `cols` array. If this option is set, columns are collapsed at the given column attribute whenever the pivot table is (re)rendered. The default behavior is to render all columns expanded initially (ie., no collapse).
-
-### arrowCollapsed
-
-This options can be used to customize the default collapsed arrow ("\u25B6") displayed with subtotal row/column labels and pivot axis labels.
-
-### arrowExpanded
-
-This options can be used to customize the default expanded arrow ("\u25B6") displayed with subtotal row/column labels and pivot axis labels.
+    "disableExpandCollapse" - Disables expand collapse operations.
+    "disableSubtotal" - Disables displaying of subtotals. This also disables expand collapse operations.
+    "hideOnExpand" - Enables hiding of subtotals when expanded.
 
 ### table.eventHandlers
 
