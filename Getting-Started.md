@@ -49,8 +49,14 @@ $(function(){
             cols: ["Party", "Age"],
             renderer: $.pivotUtilities.subtotal_renderers["Table With Subtotal"],
             rendererOptions: {
-                collapseRowsAt: 1,
-                collapseColsAt: 0
+                arrowExpanded: "[+]",
+                arrowCollapsed: "[-]",
+                rowSubtotalDisplay: {
+                    collapseAt: 0
+                },
+                colSubtotalDisplay: {
+                    collapseAt: 0
+                }
             }
         });
     });
@@ -74,10 +80,16 @@ $(function(){
             renderers: $.pivotUtilities.subtotal_renderers,
             rendererName: "Table With Subtotal",
             rendererOptions: {
-                collapseColsAt: 0
+                arrowExpanded: "[+]",
+                arrowCollapsed: "[-]",
+                rowSubtotalDisplay: {
+                    collapseAt: 0
+                },
+                colSubtotalDisplay: {
+                    collapseAt: 0
+                }
             }
         });
     });
 });
 ```
-
