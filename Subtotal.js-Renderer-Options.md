@@ -30,6 +30,7 @@ Is a dictionary of options that can be used to control the way column-subtotals 
     "collapseAt" - Collapse columns at the given level (numeric index of `cols` array)
     "disableExpandCollapse" - Disables expand collapse operations. Defaults to false.
     "disableFrom" - Disables displaying of subtotal from the given level (numeric index of `cols` array)
+    "disableAfter" - **Deprecated**. Disables displaying of subtotal after the given level (numeric index of `cols` array)
     "disableSubtotal" - **Deprecated**. Disables displaying of subtotals.
     "hideOnExpand" - Enables hiding of subtotals when expanded. Defaults to false.
 
@@ -38,9 +39,10 @@ Is a dictionary of options that can be used to control the way column-subtotals 
 
 Is a dictionary of options that can be used to control the way row-subtotals are displayed. It supports following options:
 
-    "collapseAt" - Collapse rows at the given level (numeric index of `cols` array)
+    "collapseAt" - Collapse rows at the given level (numeric index of `rows` array)
     "disableExpandCollapse" - Disables expand collapse operations. Defaults to false.
-    "disableFrom" - Disables displaying of subtotal from the given level (numeric index of `cols` array)
+    "disableFrom" - Disables displaying of subtotal from the given level (numeric index of `rows` array)
+    "disableAfter" - **Deprecated**. Disables displaying of subtotal after the given level (numeric index of `rows` array)
     "disableSubtotal" - **Deprecated**. Disables displaying of subtotals.
     "hideOnExpand" - Enables hiding of subtotals when expanded. Defaults to false.
 
